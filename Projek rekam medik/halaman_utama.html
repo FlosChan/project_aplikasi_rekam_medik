@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekam Medik</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="halaman_utama.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-hospital-user"></i> Rekam Medik
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#beranda">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pasien">Data Pasien</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dokter">Dokter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jadwal">Jadwal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#laporan">Laporan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#profil">Profil</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container text-center text-white">
+            <h1 class="display-4 fw-bold mb-4">Selamat Datang di Sistem Rekam Medik</h1>
+            <p class="lead mb-4">Kelola data pasien dan jadwal terpadu dengan mudah</p>
+            <a href="#pasien" class="btn btn-light btn-lg me-3">Lihat Data Pasien</a>
+            <a href="#jadwal" class="btn btn-outline-light btn-lg">Cek Jadwal</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            <!-- Dashboard Stats -->
+            <div class="row mb-5">
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="card card-stats shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-users text-primary fa-3x mb-3"></i>
+                            <h5 class="card-title">Total Pasien</h5>
+                            <p class="card-text display-6">0</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="card card-stats shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-user-md text-success fa-3x mb-3"></i>
+                            <h5 class="card-title">Jumlah Dokter</h5>
+                            <p class="card-text display-6">0</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="card card-stats shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-calendar-check text-warning fa-3x mb-3"></i>
+                            <h5 class="card-title">Jadwal Hari Ini</h5>
+                            <p class="card-text display-6">0</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-3">
+                    <div class="card card-stats shadow-sm h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-file-medical text-danger fa-3x mb-3"></i>
+                            <h5 class="card-title">Laporan Bulan Ini</h5>
+                            <p class="card-text display-6">0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <section id="features" class="mb-5">
+                <h2 class="text-center mb-4 fw-bold">Fitur Utama</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card feature-card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <i class="fas fa-database text-primary fa-2x mb-3"></i>
+                                <h5 class="card-title">Manajemen Data Pasien</h5>
+                                <p class="card-text">Kelola data pasien dengan mudah dan aman dengan sistem terintegrasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card feature-card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <i class="fas fa-calendar-alt text-success fa-2x mb-3"></i>
+                                <h5 class="card-title">Penjadwalan Konsultasi</h5>
+                                <p class="card-text">Atur jadwal konsultasi dokter dengan sistem yang fleksibel dan efisien.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card feature-card border-0 shadow-sm h-100">
+                            <div class="card-body">
+                                <i class="fas fa-chart-bar text-warning fa-2x mb-3"></i>
+                                <h5 class="card-title">Laporan Komprehensif</h5>
+                                <p class="card-text">Buat laporan detail untuk analisis dan evaluasi performa klinik.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2026 Sistem Rekam Medik. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="halaman_utama.js"></script>
+</body>
+</html>
